@@ -7,8 +7,8 @@ close all
 % load('syreDefaultMotor.mat')
 load('SM_1.mat')
 
-addpath functions/
-addpath end_data/
+addpath functions
+addpath end_data
 load('max_torque.mat')
 
 %% CURRENT LIMIT

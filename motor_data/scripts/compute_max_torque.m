@@ -4,7 +4,7 @@ close all
 
 %% LOAD DATA
 
-addpath functions/
+addpath functions
 %load('syreDefaultMotor.mat')
 load('SM_1.mat')
 
