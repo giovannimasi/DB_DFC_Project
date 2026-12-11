@@ -4,7 +4,7 @@ close all
 
 %% Load Maps
 
-addpath sim_data/
+addpath sim_data
 load("inv_maps.mat")
 load("pm_iron_losses.mat")
 load("skin_losses.mat")
@@ -28,7 +28,7 @@ fsw = 9e3;
 dt_norm = t_dead * fsw;
 
 % Inverter Type (1 -> PWM, 2-> Average) 
-vsi_type = 2;
+vsi_type = 1;
 
 % Solver Max Step Time
 if (vsi_type < 1.5)
@@ -53,7 +53,7 @@ wb = 2*pi*fb;
 zi = 0.1;  
 
 % Deadbeat Flux Controller Type (1 -> FVC ab, 2 -> FVC dq, 3 -> FPC dqs) 
-db_type = 3;
+db_type = 1;
 
 %% SET ACCELERATION AND TORQUE RATE
 

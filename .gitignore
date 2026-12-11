@@ -1,4 +1,6 @@
 slprj/
 *.autosave
 *.slxc
-
+*.original
+figures/
+figures/**
