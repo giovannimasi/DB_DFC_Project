@@ -2,5 +2,9 @@ slprj/
 *.autosave
 *.slxc
 *.original
-figures/
-figures/**
+figures/ab_fab.fig
+figures/ab_torque.fig
+figures/dqs_torque.fig
+figures/dq_torque.fig
+
+figures/*.fig
